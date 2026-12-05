@@ -8,8 +8,10 @@ export interface FllTeam {
   awards: AwardLine[];
 }
 
+export const mentorship = { teams: 13, since: 2015 } as const;
+
 export const fll = {
-  lede: "Ten teams founded. Twelve mentored. Three qualifiers hosted.",
+  lede: `Since ${mentorship.since}, Firebots have mentored ${mentorship.teams} FIRST LEGO League teams in Sunnyvale.`,
   pillars: [
     {
       title: "Research",
@@ -30,20 +32,28 @@ export const fll = {
       name: "FLL Challenge",
       ages: "Ages 9–14",
       body: "A robot game on the table and an innovation project judged alongside it.",
-      image: "/images/fll-mentorship/01-fll-rgb-challenge-vert-icon-full-color.png",
+      image:
+        "/images/fll-mentorship/01-fll-rgb-challenge-vert-icon-full-color.png",
     },
     {
       name: "FLL Explore",
       ages: "Ages 6–10",
       body: "Teams build a motorized LEGO model and present a poster about what they learned.",
-      image: "/images/fll-mentorship/02-fll-rgb-explore-vert-icon-full-color.png",
+      image:
+        "/images/fll-mentorship/02-fll-rgb-explore-vert-icon-full-color.png",
     },
   ],
-  historyHeading: "Since 2015",
+  historyHeading: `Since ${mentorship.since}`,
   history:
-    "We have founded 10 FLL Challenge teams in Sunnyvale, mentored 12+, and hosted qualifiers in 2018, 2019, and 2022.",
-  videoSeries: "In 2020 we shipped a free video series so FLL teams could start without meeting in person.",
-  videoSections: ["FLL Fundamentals", "Project", "Robot Design and Strategy", "EV3 Programming"],
+    "We have founded 10 FLL Challenge teams in Sunnyvale and hosted qualifiers in 2018, 2019, and 2022.",
+  videoSeries:
+    "In 2020 we shipped a free video series so FLL teams could start without meeting in person.",
+  videoSections: [
+    "FLL Fundamentals",
+    "Project",
+    "Robot Design and Strategy",
+    "EV3 Programming",
+  ],
   images: {
     photo: "/images/fll-mentorship/03-img-20151121-172506-1.jpg",
     history: "/images/fll-mentorship/04-alpha-betas-jpg.jpg",
@@ -54,7 +64,9 @@ export const fll = {
 export const fllTeams: FllTeam[] = [
   {
     name: "FLL-C Team 55971 (Electroids)",
-    awards: [{ event: "2022/2023 Spring Tournament", result: "Champions Award" }],
+    awards: [
+      { event: "2022/2023 Spring Tournament", result: "Champions Award" },
+    ],
   },
   { name: "FLL-C Team 60169", awards: [] },
   {
@@ -87,7 +99,9 @@ export const fllTeams: FllTeam[] = [
   },
   {
     name: "FLL-E Team 7755",
-    awards: [{ event: "2019 Learning Expo", result: "Artistic Eye Recognition" }],
+    awards: [
+      { event: "2019 Learning Expo", result: "Artistic Eye Recognition" },
+    ],
   },
   {
     name: "FLL-C Team 44580",

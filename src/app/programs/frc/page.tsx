@@ -10,10 +10,5 @@ export const metadata: Metadata = {
 };
 
 export default function FrcPage() {
-  return (
-    <>
-      <ProgramPage program={frc} />
-      <FrcSeasonResults />
-    </>
-  );
+  return <ProgramPage program={frc} results={<FrcSeasonResults />} />;
 }

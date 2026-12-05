@@ -26,16 +26,32 @@ export const site = {
   interestForm:
     "https://docs.google.com/forms/d/e/1FAIpQLSdOpqhll2HEeXLmFyH1IaQYhDBCd9qkQIRbUnCskEbzoppyfQ/viewform",
   socials: [
-    { label: "Instagram", handle: "@fremonthighrobotics", href: "https://instagram.com/fremonthighrobotics" },
-    { label: "Facebook", handle: "@team3501firebots", href: "https://www.facebook.com/team3501firebots" },
-    { label: "LinkedIn", handle: "Fremont High Robotics", href: "https://www.linkedin.com/company/fremonthighrobotics/" },
-    { label: "YouTube", handle: "Fremont High Robotics", href: "https://www.youtube.com/channel/UCPZuKombbt5KCHR8Gli6kRg" },
+    {
+      label: "Instagram",
+      handle: "@fremonthighrobotics",
+      href: "https://instagram.com/fremonthighrobotics",
+    },
+    {
+      label: "Facebook",
+      handle: "@team3501firebots",
+      href: "https://www.facebook.com/team3501firebots",
+    },
+    {
+      label: "LinkedIn",
+      handle: "Fremont High Robotics",
+      href: "https://www.linkedin.com/company/fremonthighrobotics/",
+    },
+    {
+      label: "YouTube",
+      handle: "Fremont High Robotics",
+      href: "https://www.youtube.com/channel/UCPZuKombbt5KCHR8Gli6kRg",
+    },
   ],
 } as const;
 
 export const nav: NavGroup[] = [
   {
-    label: "About",
+    label: "Team",
     children: [
       { label: "History", href: paths.about.history },
       { label: "Structure & Values", href: paths.about.structure },
@@ -46,6 +62,7 @@ export const nav: NavGroup[] = [
   {
     label: "Programs",
     children: [
+      { label: "All programs", href: paths.programs.index },
       { label: "Firebots FRC", href: paths.programs.frc },
       { label: "FTC", href: paths.programs.ftc },
       { label: "Business", href: paths.programs.business },
@@ -53,10 +70,13 @@ export const nav: NavGroup[] = [
     ],
   },
   {
-    label: "Outreach",
+    label: "Community",
     children: [
+      { label: "Community Impact", href: paths.community.index },
       { label: "FLL Mentorship", href: paths.outreach.fll },
       { label: "Previous Events", href: paths.outreach.events },
+      { label: "Torchbearing Tutors", href: paths.community.tutors },
+      { label: "Kindling Kits", href: paths.community.kits },
     ],
   },
   {
@@ -67,16 +87,7 @@ export const nav: NavGroup[] = [
       { label: "Gallery", href: paths.updates.gallery },
     ],
   },
-  {
-    label: "Community",
-    children: [
-      { label: "Community Impact", href: paths.community.index },
-      { label: "Torchbearing Tutors", href: paths.community.tutors },
-      { label: "Kindling Kits", href: paths.community.kits },
-    ],
-  },
   { label: "Sponsors", href: paths.sponsors },
-  { label: "Join", href: paths.join },
   { label: "Contact", href: paths.contact },
 ];
 

@@ -6,8 +6,9 @@ export const frc: Program = {
   href: paths.programs.frc,
   eyebrow: "FRC · Team 3501",
   title: "FIRST Robotics Competition",
-  short: "Design, build, and compete with a robot from scratch — 3v3 alliances.",
-  cover: "/images/home/06-ee0b-mv2.jpg",
+  short:
+    "Design, build, and compete with a robot from scratch — 3v3 alliances.",
+  cover: "/images/team-gallery/14-img-8898-jpg.jpg",
   highlights: [
     { value: "39", label: "students this season" },
     { value: "4", label: "technical subteams" },
@@ -17,25 +18,28 @@ export const frc: Program = {
     {
       heading: "Team 3501 Firebots",
       body: "After FTC, mentors invite students onto Firebots. Four technical subteams — Design, Manufacturing, Electrical, and Software — plus Integration toward the end of build season.",
-      image: "/images/home/06-ee0b-mv2.jpg",
-      imageAlt: "Firebots at an FRC competition",
+      image: "/images/team-gallery/14-img-8898-jpg.jpg",
+      imageAlt: "Firebots with their competition robot, 2019–20 season",
     },
   ],
   subteamsHeading: "Technical subteams",
   subteams: [
     {
       name: "Mechanical Design",
-      description: "CAD the robot and guide manufacturing through build season.",
+      description:
+        "CAD the robot and guide manufacturing through build season.",
       image: "/images/frc/03-mechdesign-logo.png",
     },
     {
       name: "Manufacturing",
-      description: "Cut, machine, and assemble the working base for electrical and software.",
+      description:
+        "Cut, machine, and assemble the working base for electrical and software.",
       image: "/images/frc/04-manufactoring-logo.png",
     },
     {
       name: "Electrical",
-      description: "Wire, power, and instrument the robot so software has a reliable machine to drive.",
+      description:
+        "Wire, power, and instrument the robot so software has a reliable machine to drive.",
     },
     {
       name: "Software",
@@ -44,7 +48,8 @@ export const frc: Program = {
     },
     {
       name: "Integration",
-      description: "Keep Design, Manufacturing, Electrical, and Software aligned on mechanisms and decisions.",
+      description:
+        "Keep Design, Manufacturing, Electrical, and Software aligned on mechanisms and decisions.",
       image: "/images/frc/05-integration-logo.png",
     },
   ],
