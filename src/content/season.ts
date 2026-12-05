@@ -14,9 +14,9 @@ export const season = {
     next: "BIOBUZZ",
   },
   donate: {
-    href: "https://givebutter.com/firebots2025",
+    href: "https://givebutter.com/firebots2026",
     label: "Donate",
-    campaign: "Fremont High Robotics Donation Campaign 2025–2026",
+    campaign: "Fremont High Robotics Donation Campaign 2026–2027",
     matching:
       "If your company matches gifts, donate through their portal. Search Fremont High Robotics or Fremont High School, and note that it is for robotics.",
     matchingContact: "sohini_stone@fuhsd.org",
@@ -35,33 +35,26 @@ export const season = {
     image: "/images/home/06-ee0b-mv2.jpg",
   },
   calendar: {
-
     embedSrc: null as string | null,
-    intro: "Shop hours and outreach dates live on the team calendar. Until we embed it here, these are the public dates.",
+    intro:
+      "Shop hours and outreach dates live on the team calendar. Until we embed it here, these are the public dates.",
     events: [
       {
-        when: "August – September",
-        title: "Tryouts",
-        detail: "Anyone who filled out the interest form gets the email first.",
-        href: paths.join,
-      },
-      {
+        start: "2026-10-09",
+        end: "2026-10-11",
         when: "October 9–11, 2026",
         title: "SoCal Showdown",
-        detail: "Offseason event in El Segundo. Listed on The Blue Alliance.",
+        detail: "Firebots competed at this offseason event in El Segundo.",
         href: "https://www.thebluealliance.com/event/2026cass",
       },
       {
-        when: "Fall 2026",
-        title: "FTC BIOBUZZ",
-        detail: "League meets typically run November through February.",
-        href: "https://ftc-events.firstinspires.org/",
-      },
-      {
-        when: "January 2027",
+        start: "2027-01-09",
+        end: "2027-01-09",
+        when: "January 9, 2027",
         title: "FRC Kickoff",
-        detail: "Build season for the next game usually starts the second Saturday in January.",
-        href: "https://www.firstinspires.org/robotics/frc",
+        detail:
+          "FIRST reveals BIOCORE, the 2027 competition game, at 9 a.m. Pacific.",
+        href: "https://www.firstinspires.org/programs/frc/game-and-season",
       },
     ],
   },
@@ -101,17 +94,20 @@ export const frc2026 = {
     {
       name: "CA District Glendale Event",
       when: "March 27–29, 2026",
-      result: "Rank 8 · 10–7–0 · Alliance 5 captain · District FIRST Impact Award",
+      result:
+        "Rank 8 · 10–7–0 · Alliance 5 captain · District FIRST Impact Award",
     },
     {
       name: "FIRST California Northern State Championship",
       when: "April 9–12, 2026 · Daly City",
-      result: "Rank 16 · 9–7–0 · Alliance 3 second pick · Woodie Flowers Finalist (Nick Hammes)",
+      result:
+        "Rank 16 · 9–7–0 · Alliance 3 second pick · Woodie Flowers Finalist (Nick Hammes)",
     },
     {
       name: "FIRST Championship · Galileo Division",
       when: "April 29 – May 2, 2026 · Houston",
-      result: "Rank 17 · 6–4–0 · Alliance 5 third pick · Excellence in Engineering",
+      result:
+        "Rank 17 · 6–4–0 · Alliance 5 third pick · Excellence in Engineering",
     },
   ],
 } as const;
@@ -131,14 +127,16 @@ export const ftc2025 = {
       name: "Emberbots",
       number: "26106",
       record: "19–6–0",
-      result: "Innovate Award and Finalist Alliance captain at South Bay League Tournament. NorCal Silicon, rank 20.",
+      result:
+        "Innovate Award and Finalist Alliance captain at South Bay League Tournament. NorCal Silicon, rank 20.",
       href: "https://ftc-events.firstinspires.org/2025/team/26106",
     },
     {
       name: "Infernobots",
       number: "16533",
       record: "15–9–0",
-      result: "Innovate Award at The Play Space #7 and Santa Clara QT #2. Winning Alliance first pick at Santa Clara. NorCal Gold, rank 11.",
+      result:
+        "Innovate Award at The Play Space #7 and Santa Clara QT #2. Winning Alliance first pick at Santa Clara. NorCal Gold, rank 11.",
       href: "https://ftc-events.firstinspires.org/2025/team/16533",
     },
     {

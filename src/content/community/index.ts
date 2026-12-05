@@ -1,4 +1,4 @@
-import type { BlueprintKind } from "@/components/fx/KitBlueprint";
+import type { BlueprintKind } from "@/components/ui/KitBlueprint";
 import { paths } from "../paths";
 
 export interface Lesson {
@@ -20,7 +20,8 @@ export const communityImpact = {
     "Inspire youth in our community to become the next generation of STEAM leaders — through lessons, kits, and hands-on activities.",
   roadmap:
     "A multi-year program, bigger than any one season of demos. We design lessons that are scalable, affordable, and easy to teach.",
-  photo: "/images/community-impact/04-99b5f0ea-1275-4b70-afa8-a22e280289f9-1-105-c.jpg",
+  photo:
+    "/images/community-impact/04-99b5f0ea-1275-4b70-afa8-a22e280289f9-1-105-c.jpg",
   gallery: {
     wide: {
       src: "/images/team-gallery/26-img-20211113-142848.jpg",
@@ -101,7 +102,8 @@ export const torchbearingTutors = {
   lessons: [
     {
       name: "Wind Flyer",
-      description: "Students explore flight, weight, and the engineering design process.",
+      description:
+        "Students explore flight, weight, and the engineering design process.",
       href: paths.community.kindlingKits.airplaneLauncher,
       blueprint: "airplane-launcher",
     },
@@ -112,7 +114,8 @@ export const torchbearingTutors = {
     },
     {
       name: "Marble Coaster",
-      description: "PVC, paper rolls, and the fundamentals of energy in motion.",
+      description:
+        "PVC, paper rolls, and the fundamentals of energy in motion.",
       href: paths.community.kindlingKits.marbleCoaster,
       blueprint: "marble-coaster",
     },
@@ -120,7 +123,8 @@ export const torchbearingTutors = {
 };
 
 export const kindlingKits = {
-  intro: "Launched in 2023: recyclable materials, a build-along video, and a kitchen-table project.",
+  intro:
+    "Launched in 2023: recyclable materials, a build-along video, and a kitchen-table project.",
   photo: "/images/kindling-kits/01-image.png",
   how: [
     {
@@ -137,9 +141,18 @@ export const kindlingKits = {
     },
   ],
   kits: [
-    { name: "Marble Coaster", href: paths.community.kindlingKits.marbleCoaster },
-    { name: "Airplane Launcher", href: paths.community.kindlingKits.airplaneLauncher },
-    { name: "Cardboard Chords", href: paths.community.kindlingKits.cardboardChords },
+    {
+      name: "Marble Coaster",
+      href: paths.community.kindlingKits.marbleCoaster,
+    },
+    {
+      name: "Airplane Launcher",
+      href: paths.community.kindlingKits.airplaneLauncher,
+    },
+    {
+      name: "Cardboard Chords",
+      href: paths.community.kindlingKits.cardboardChords,
+    },
   ],
 };
 
@@ -168,7 +181,8 @@ export const kitPages: KitPage[] = [
     teaches: "Energy",
     blueprint: "marble-coaster",
     photo: "/images/kindling-kits/01-image.png",
-    summary: "Design a roller coaster. Learn energy. Race a marble. Watch out, Six Flags.",
+    summary:
+      "Design a roller coaster. Learn energy. Race a marble. Watch out, Six Flags.",
     activities: [
       {
         heading: "About Marble Coaster",
@@ -206,7 +220,8 @@ export const kitPages: KitPage[] = [
     href: paths.community.kindlingKits.cardboardChords,
     teaches: "Sound",
     blueprint: "cardboard-chords",
-    summary: "Build a cardboard four-string guitar and learn the science behind how string instruments work.",
+    summary:
+      "Build a cardboard four-string guitar and learn the science behind how string instruments work.",
     activities: [
       {
         heading: "About Cardboard Chords",
@@ -220,4 +235,43 @@ export const kitPages: KitPage[] = [
   },
 ];
 
-export const kitBySlug = (slug: KitPage["slug"]) => kitPages.find((kit) => kit.slug === slug)!;
+export const kitBySlug = (slug: KitPage["slug"]) =>
+  kitPages.find((kit) => kit.slug === slug)!;
+
+export const kitInstructions: Record<
+  KitPage["slug"],
+  { supplies: string; steps: string[]; diagram: string }
+> = {
+  "marble-coaster": {
+    supplies: "Paper rolls or PVC track, tape, and a marble.",
+    steps: [
+      "Arrange sections of track so the marble starts high and rolls toward a lower finish.",
+      "Support the track with rolled paper or other sturdy materials. Tape the sections together so the marble can cross each joint.",
+      "Roll the marble through. Change the starting height or the shape of the track and see whether the marble reaches the finish.",
+    ],
+    diagram:
+      "A marble starts on a raised track that dips, rises, and levels out toward the finish.",
+  },
+  "airplane-launcher": {
+    supplies:
+      "Paper for airplanes and a simple guide ramp made from cardboard.",
+    steps: [
+      "Fold two paper airplanes with different wing shapes.",
+      "Set up the guide ramp in a clear space and launch each plane from the same starting point.",
+      "Keep the launch angle and push as consistent as you can. Measure how far each plane goes, then change a fold and test again.",
+    ],
+    diagram:
+      "The ramp sets the plane’s release angle. The dashed line traces its flight after release.",
+  },
+  "cardboard-chords": {
+    supplies:
+      "A sturdy cardboard box, four rubber bands, and two short cardboard strips.",
+    steps: [
+      "Stretch four rubber bands around the box so they run side by side.",
+      "Slide a strip of cardboard beneath the bands at each end to lift them off the box.",
+      "Pluck each band. Press down on a band to shorten the part that vibrates and listen for a change in pitch.",
+    ],
+    diagram:
+      "Four parallel strings cross a hollow cardboard body. Plucking the strings makes them vibrate.",
+  },
+};

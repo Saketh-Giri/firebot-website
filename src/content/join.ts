@@ -4,7 +4,13 @@ export interface Faq {
 }
 
 export const joinIntro =
-  "Curious about design, code, marketing, or events — or brand new to all of it? Fill out the interest form and we will email you about tryouts.";
+  "Explore design, code, marketing, or events at Fremont High. New members start in FTC, and no prior robotics experience is needed.";
+
+export const recruitment = {
+  formOpen: false,
+  status:
+    "The 2026–27 interest form has closed. Contact the team for updates about the next tryout cycle.",
+};
 
 export const subteamTags = [
   "Mechanical Design",
@@ -18,7 +24,8 @@ export const subteamTags = [
 
 export const faqs: Faq[] = [
   {
-    question: "Do students need experience or knowledge in robotics to try out?",
+    question:
+      "Do students need experience or knowledge in robotics to try out?",
     answer: [
       "No. Tryouts look at curiosity, dedication, and alignment with our core values more than prior robotics knowledge.",
     ],
@@ -43,8 +50,11 @@ export const faqs: Faq[] = [
   },
   {
     question: "How do tryouts work?",
-    answer: ["Fill out the interest form. Details arrive in the fall."],
+    answer: [
+      "When registration opens, fill out the interest form to receive details about fall tryouts.",
+    ],
   },
 ];
 
-export const recruitmentFlyer = "/images/join-the-team/01-2022-2023-recruitment-flyer.jpg";
+export const recruitmentFlyer =
+  "/images/join-the-team/01-2022-2023-recruitment-flyer.jpg";

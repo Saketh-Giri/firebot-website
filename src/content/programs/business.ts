@@ -18,14 +18,24 @@ export const business: Program = {
       heading: "Keep the organization running",
       body: "Business manages the budget, writes newsletters and grants, and represents the team in front of judges. Members come from every competition team.",
       image: "/images/business-and-marketing/01-img-6050-heic.png",
-      imageAlt: "Students working on business materials",
+      imageAlt: "Firebots students gathering at a team event",
     },
   ],
   subteamsHeading: "What students work on",
   subteams: [
-    { name: "Finance", description: "Budgets and responsible use of team funds." },
-    { name: "Sponsors", description: "Newsletters, competition branding, and ongoing relationships." },
-    { name: "Judging", description: "Presenting the team's work during competition." },
+    {
+      name: "Finance",
+      description: "Budgets and responsible use of team funds.",
+    },
+    {
+      name: "Sponsors",
+      description:
+        "Newsletters, competition branding, and ongoing relationships.",
+    },
+    {
+      name: "Judging",
+      description: "Presenting the team's work during competition.",
+    },
   ],
   photos: [
     {

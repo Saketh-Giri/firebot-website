@@ -1,34 +1,42 @@
 import Image from "next/image";
-import { clsx } from "@/lib/clsx";
 
 export function Photo({
   src,
   alt,
-  className,
-  sizes = "(min-width: 1024px) 50vw, 100vw",
+  caption,
+  credit,
+  className = "",
+  sizes = "(min-width: 1408px) 612px, (min-width: 800px) 45vw, (min-width: 640px) calc(100vw - 64px), calc(100vw - 40px)",
   priority = false,
+  eager = false,
 }: {
   src: string;
   alt: string;
+  caption?: string;
+  credit?: string;
   className?: string;
   sizes?: string;
   priority?: boolean;
+  eager?: boolean;
 }) {
   return (
-    <div
-      className={clsx(
-        "relative overflow-hidden rounded-2xl border border-white/10 bg-surface-2 shadow-lift",
-        className,
+    <figure className={"photo " + className}>
+      <div className="photo-frame">
+        <Image
+          src={src}
+          alt={alt}
+          fill
+          sizes={sizes}
+          preload={priority}
+          loading={eager && !priority ? "eager" : undefined}
+        />
+      </div>
+      {caption && (
+        <figcaption>
+          {caption}
+          {credit && <span>{credit}</span>}
+        </figcaption>
       )}
-    >
-      <Image
-        src={src}
-        alt={alt}
-        fill
-        sizes={sizes}
-        priority={priority}
-        className="object-cover"
-      />
-    </div>
+    </figure>
   );
 }
