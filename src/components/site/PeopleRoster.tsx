@@ -1,7 +1,14 @@
 import Image from "next/image";
 import type { PersonGroup } from "@/content/about/people";
+import { clsx } from "@/lib/clsx";
 
-export function PeopleRoster({ groups }: { groups: PersonGroup[] }) {
+export function PeopleRoster({
+  groups,
+  squarePortraits = false,
+}: {
+  groups: PersonGroup[];
+  squarePortraits?: boolean;
+}) {
   return (
     <div className="space-y-10">
       {groups.map((group) => (
@@ -10,13 +17,18 @@ export function PeopleRoster({ groups }: { groups: PersonGroup[] }) {
           <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {group.people.map((person) => (
               <li className="border-b border-rule pb-4" key={person.name}>
-                <div className="relative mb-3 aspect-[4/3] bg-panel">
+                <div
+                  className={clsx(
+                    "relative mb-3 bg-panel",
+                    squarePortraits ? "aspect-square" : "aspect-[4/3]",
+                  )}
+                >
                   {person.image ? (
                     <Image
                       src={person.image}
                       alt=""
                       fill
-                      sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw"
+                      sizes="(min-width: 1408px) 411px, (min-width: 1024px) 30vw, (min-width: 640px) 45vw, calc(100vw - 40px)"
                       className="object-cover object-[center_30%]"
                     />
                   ) : (

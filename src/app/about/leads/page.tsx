@@ -15,7 +15,7 @@ export default function LeadsPage() {
       <PageHero eyebrow="Leadership" title="Our leadership" lede={leadsIntro} />
 
       <Section>
-        <PeopleRoster groups={leadGroups} />
+        <PeopleRoster groups={leadGroups} squarePortraits />
       </Section>
     </>
   );
